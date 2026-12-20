@@ -14,7 +14,7 @@ out of the total in silence. That is the same shape any `du` or disk-usage scree
 and it is the difference between a tool you can run on a real disk and one that hangs
 on the first symlink.
 
-Live page: *(added once the page is serving)*
+Live page: https://hamza44ahmed55.github.io/13-disk-space-report/
 
 ## What it does
 
