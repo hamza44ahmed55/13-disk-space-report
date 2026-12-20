@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>القرص اتملى</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f8; color: #15181e;
+    font-family: system-ui, -apple-system, "Segoe UI", Tahoma, "Noto Sans Arabic", sans-serif;
+    font-size: 16px; line-height: 1.55; overflow-x: hidden; }
+  main { max-width: 560px; margin: 0 auto; padding: 16px 14px 8px; }
+  header { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+  h1 { font-size: 1.26rem; margin: 0 0 6px; line-height: 1.3; }
+  .lede { color: #4b5563; font-size: .92rem; margin: 0; }
+  .lang { flex: 0 0 auto; border: 1px solid #d3d8de; background: #fff; color: #15181e;
+    border-radius: 999px; padding: 6px 12px; font-size: .85rem; cursor: pointer; min-width: 44px; }
+  .card { background: #fff; border: 1px solid #e3e7ec; border-radius: 14px; padding: 14px; margin-top: 14px; }
+  h2 { font-size: 1rem; margin: 0 0 10px; color: #374151; font-weight: 600; }
+  .sum { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+  .sum b { font-size: 1.3rem; }
+  .sum span { color: #6b7280; font-size: .8rem; }
+  .row { display: flex; align-items: baseline; gap: 8px; padding: 6px 0; border-radius: 8px;
+    font-size: .88rem; cursor: default; }
+  .row.folder { cursor: pointer; }
+  .row.folder:hover { background: #f2f5f9; }
+  .row .name { flex: 1 1 auto; word-break: break-word; }
+  .row .size { flex: 0 0 auto; color: #374151; font-variant-numeric: tabular-nums; font-size: .8rem; }
+  .row .graph { flex: 0 0 auto; color: #1f6feb; font-size: .72rem; letter-spacing: -1px; }
+  .big { display: flex; justify-content: space-between; gap: 8px; padding: 6px 0;
+    border-top: 1px solid #eef1f4; font-size: .88rem; }
+  .big .size { color: #374151; font-variant-numeric: tabular-nums; font-size: .8rem; }
+  .big .rank { display: inline-block; min-width: 1.1em; color: #9aa3af; font-weight: 600; }
+  ul.guards { margin: 0; padding-inline-start: 18px; font-size: .88rem; color: #374151; }
+  ul.guards li { margin-bottom: 6px; }
+  .note { color: #6b7280; font-size: .78rem; margin: 8px 0 0; }
+  .foot { color: #4b5563; font-size: .84rem; margin: 12px 0 0; }
+  .badge-line { max-width: 560px; margin: 0 auto 28px; padding: 0 14px; text-align: center; font-size: 13px; color: #6b7280; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <h1 id="title">القرص اتملى</h1>
+      <p class="lede" id="lede"></p>
+    </div>
+    <button class="lang" id="lang-button" type="button" aria-label="English">EN</button>
+  </header>
+
+  <section class="card">
+    <h2 id="tree-heading"></h2>
+    <div class="sum"><b id="total">0</b><span id="counts"></span></div>
+    <div id="tree"></div>
+    <p class="note" id="hint"></p>
+  </section>
+
+  <section class="card">
+    <h2 id="biggest-heading"></h2>
+    <div id="biggest"></div>
+  </section>
+
+  <section class="card">
+    <h2 id="guards-heading"></h2>
+    <ul class="guards">
+      <li id="guard-depth"></li>
+      <li id="guard-loop"></li>
+      <li id="guard-error"></li>
+    </ul>
+    <p class="foot" id="foot"></p>
+  </section>
+</main>
+<footer class="badge-line" dir="rtl">المشروع 13 من 100</footer>
+<script src="space.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
